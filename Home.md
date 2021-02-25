@@ -1,3 +1,9 @@
-Welcome to the SortComparison wiki!
+## Результаты сравнения алгоритмов сортировки
 
-![](sort-results.png)
+![](https://github.com/cheshire-salmon/SortComparison/blob/main/sort-results.png)
+
+### Легенда 
+* **Random**   - массив состоит из случайных чисел
+* **Sorted**   - отсортированный массив
+* **Reversed** - массив отсортирован в обратном порядке
+* **-1**      - сортировка заняла > 60 секунд
